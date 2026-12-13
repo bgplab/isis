@@ -1,33 +1,75 @@
-# Configure a BGP route server
+# Lab Title (must match the title of the docs page, README.md, mkdocs.yml, and the index pages)
 ---
+# Use ../../defaults-ipv6.yml as well if you need IPv6 (dual-stack) addressing
 defaults.sources.extra: [ ../../defaults.yml ]
-name: CHANGE
+# defaults.sources.extra: [ ../../defaults.yml, ../../defaults-ipv6.yml ]
 
-plugin: [ check_validate ]
-#_validate_version: 1.8.3
-#_include: [ validate.yml ]
+version: '26.10'                        # Minimum netlab release needed to run the lab
+
+# Remove the validation-related settings if the lab has no validation tests
+plugin: [ check_validate ]              # Add check_isis_type or check_static if needed
+_include: [ validate.yml ]
+_validate_version: '26.10'              # Minimum netlab release needed for the validation tests
+
+# Global IS-IS parameters (inherited by all nodes running IS-IS)
+isis.area: '49.0001'
+isis.type: level-2
+
+# Configure IS-IS on all lab devices when the student has to modify an existing
+# IS-IS network. Set the modules on the external group instead when the student
+# configures IS-IS on the device under test from scratch.
+#
+# module: [ isis ]
 
 groups:
-  external:
-    members: []
-
-module: [ bgp ]
+  external:                             # Preconfigured routers the student doesn't touch
+    members: [ x1, x2 ]
+    module: [ isis ]
+#   device: linux                       # External devices that aren't routers
+#
+# Nodes running the validation tests if they are not the external routers
+# (check_validate uses them to check whether the device supports the tests)
+#
+# validate:
+#   members: [ r1, r2 ]
+#
+# Hosts attached to the lab routers
+#
+# hosts:
+#   members: [ h1, h2 ]
+#   device: linux
 
 nodes:
-  rs:
-    bgp.as: 65000
-  isp1:
-    bgp.as: 65100
-    loopback.ipv4: 192.168.100.1/24
-  isp2:
-    bgp.as: 65103
-    loopback.ipv4: 192.168.103.1/24
-  isp3:
-    bgp.as: 65107
-    loopback.ipv4: 192.168.107.1/24
-links: []
+  rtr:                                  # The device you're configuring
+    frr.daemons: [ isisd ]              # Start the IS-IS daemon on FRRouting
+  x1:
+  x2:
+# x2:
+#   isis.area: '49.0002'                # Node-specific IS-IS parameters
+#   isis.type: level-1-2
+#   config: [ cfg_name ]                # Custom configuration in cfg_name/<device>.j2
+#                                       # or cfg_name/<node>.<device>.j2
+# h1:
+#   id: 10                              # Fixed node ID (determines the IP addresses)
+
+links: [ rtr-x1, rtr-x2 ]
+#
+# More complex links
+#
+# links:
+# - rtr-x1
+# - interfaces: [ rtr, x2 ]
+#   isis.metric: 20                     # IS-IS metric
+#   isis.network_type: False            # Keep the default (multi-access) network type
+# - interfaces: [ x1, h1 ]
+#   isis: False                         # Don't run IS-IS on this link
+#   prefix.ipv4: 172.16.42.0/24         # Use a fixed IPv4 prefix
+# - group: core                         # Set the same parameters on a group of links
+#   isis.type: level-2
+#   members: [ x1-x2 ]
 
 message: |
-  The "NAME" lab is ready.
-  Use "netlab connect c1" to connect to your router and
-  "netlab connect u2 --show" to execute show commands on u2.
+  The "Lab Title" lab is ready. Connect to your router with "netlab connect rtr".
+# message: |
+#   The "Lab Title" lab is ready. Connect to the lab devices with "netlab connect"
+#   and use "netlab connect --show" to execute show commands on h1 and h2.

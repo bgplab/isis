@@ -1,9 +1,14 @@
-# Validate the "..." lab
+# Validate the "Lab Title" lab
 ---
+# The check_validate plugin uses the 'devices' list of the first test to
+# decide whether the lab validation works on the devices used in the lab
+#
 adj:
   description: Check IS-IS adjacencies
   nodes: [ x1, x2 ]
+  devices: [ frr ]
   plugin: isis_neighbor('rtr',level='L2',area='49.0001')
+  stop_on_error: True                   # Don't run other tests if this one fails
 
 pfx_x1:
   description: Check for X1 loopback on X2
@@ -14,3 +19,32 @@ pfx_x2:
   description: Check for X2 loopback on X1
   nodes: [ x1 ]
   plugin: isis_prefix(pfx=nodes.x2.loopback.ipv4,level='2')
+
+# Check that a prefix is NOT in the LSP database. Use 'level: warning' for
+# tests that point out suboptimal (but not invalid) configurations
+#
+# pfx_l1:
+#   description: Check whether RTR advertises its loopback into the level-1 database
+#   nodes: [ x1 ]
+#   plugin: isis_prefix(pfx=nodes.rtr.loopback.ipv4,level='1',present=False)
+#   pass: RTR advertises its loopback only into the level-2 database
+#   fail: RTR advertises its loopback into the level-1 database
+#   level: warning
+
+# End-to-end connectivity
+#
+# ping:
+#   description: Connectivity check between H1 and H2
+#   nodes: [ h1 ]
+#   plugin: ping('h2')
+
+# Device-specific test using a show command
+#
+# lb_x2:
+#   description: Check how X1 reaches the X2 loopback
+#   nodes: [ x1 ]
+#   exec:
+#     frr: vtysh -c 'show ip route {{ hostvars.x2.loopback.ipv4 }}'
+#   valid:
+#     frr: "'{{ interfaces[0].ifname }}' in stdout"
+#   fail: X1 does not reach X2 through RTR
