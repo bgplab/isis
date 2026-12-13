@@ -16,6 +16,14 @@ extra:
     'Upcoming Labs': '3-upcoming'
     'About': '99-about'
   min_extra_toc: 2
+  llmstxt:
+    intro: |
+      Hands-on IS-IS configuration lab exercises built with netlab (https://netlab.tools/).
+      Every page is available as Markdown (the URLs listed below). The lab topologies,
+      validation tests, and device configuration templates are in the GitHub repository
+      (https://github.com/bgplab/isis); the lab described in <category>/<lab>.md is
+      in the <category>/<lab> directory of the repository.
+    optional: [ Upcoming ]
   other:
     'BGP': 'https://bgplabs.net/'
     'EVPN/VXLAN': 'https://evpn.bgplabs.net/'
@@ -25,6 +33,8 @@ copyright: (C) 2023–2026 Ivan Pepelnjak (ipSpace.net AG) and contributors
 plugins:
 - search
 - include_dir_to_nav
+hooks:
+- _mkdocs_theme/hooks/llmstxt.py
 nav:
 - Home:
   - index.md
