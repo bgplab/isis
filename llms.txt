@@ -1,0 +1,56 @@
+# IS-IS Labs
+
+> Hands-on IS-IS labs using virtual devices
+
+Hands-on IS-IS configuration lab exercises built with netlab (https://netlab.tools/).
+Every page is available as Markdown (the URLs listed below). The lab topologies,
+validation tests, and device configuration templates are in the GitHub repository
+(https://github.com/bgplab/isis); the lab described in <category>/<lab>.md is
+in the <category>/<lab> directory of the repository.
+
+## Home
+
+- [Labs Overview](https://isis.bgplabs.net/index.md): This series of hands-on labs will help you master the IS-IS routing protocol configuration on a platform of your choice, including:
+- [About the Project](https://isis.bgplabs.net/99-about.md): In 2023, I started the Open-Source BGP Labs project to recreate the labs I created in the early 1990s. As I posted a status update a year later, Henk Smit made an excellent suggestion:
+
+## Installation
+
+- [Installation and Setup](https://isis.bgplabs.net/1-setup.md): It's easiest to use the IS-IS labs with netlab. Still, you can use most of them (potentially with slightly reduced functionality) with any other virtual lab environment or on physical gear.
+- [Use GitHub Codespaces](https://isis.bgplabs.net/4-codespaces.md): You can run IS-IS labs in (free) GitHub codespaces; all you need is a GitHub account:
+
+## Basics
+
+- [Overview](https://isis.bgplabs.net/basic/index.md): The first set of the IS-IS labs focuses on the configuration, monitoring, and troubleshooting of basic IS-IS features:
+- [Configuring IS-IS on FRRouting](https://isis.bgplabs.net/basic/0-frrouting.md): Most networking devices use a configuration command line interface (CLI) to interact with the end-user. The CLI usually provides show commands to inspect the state of the device and a configuration mode that allows the user to configure the device.
+- [Configure IS-IS Routing for IPv4](https://isis.bgplabs.net/basic/1-simple-ipv4.md): We'll start with the simplest possible scenario: we're adding a new router to an existing IS-IS network and have to configure IS-IS routing on it.
+- [Explore IS-IS Data Structures](https://isis.bgplabs.net/basic/2-explore.md): You'll explore IS-IS adjacencies and the IS-IS LSP database (LSPDB) in this lab. We'll use the topology from the Configure IS-IS Routing for IPv4 lab exercise:
+- [IS-IS on Point-to-Point Links](https://isis.bgplabs.net/basic/3-p2p.md): In the Configure IS-IS Routing for IPv4 lab exercise, I told you to configure the links as point-to-point links and promised a detailed explanation in a follow-up lab exercise.
+- [Using IS-IS Metrics](https://isis.bgplabs.net/basic/4-metric.md): Like OSPF, IS-IS uses interface costs (called link metrics) to calculate the best path toward destination IP prefixes. Unlike OSPF, the default metrics are fixed (usually set to 10) and do not reflect the interface bandwidth.
+- [Dual-Stack (IPv4+IPv6) IS-IS Routing](https://isis.bgplabs.net/basic/5-ipv6.md): Adding IPv6 support to IS-IS seems like a no-brainer. The data structures describing the network topology are extensible, and we already have TLVs for links and IPv4 prefixes. Let's add IPv6 prefixes and call it a day.
+- [Optimize Simple IS-IS Deployments](https://isis.bgplabs.net/basic/6-level-2.md): In the Configure IS-IS Routing for IPv4 lab exercise, I told you to configure the routers as level-2 intermediate systems and promised a detailed explanation in a follow-up lab exercise. It's time to open that can of worms.
+- [Running IS-IS Over Unnumbered/LLA-only Interfaces](https://isis.bgplabs.net/basic/7-unnumbered.md): IS-IS does not use IPv4 or IPv6 to exchange routing information. It uses a dedicated layer-3 protocol (it has its own 802.1 Service Access Point -- SAP) and transports IPv4/IPv6 information only in various TLVs inside the LSPs.
+
+## Features
+
+- [Passive IS-IS Interfaces](https://isis.bgplabs.net/feature/1-passive.md): Running an IGP on an untrusted network edge is a bad idea. Unless you take extra security measures like MD5 passwords, an intruder can establish an IGP adjacency with your router and insert any prefix they wish into your network.
+- [Influence the Designated IS Election](https://isis.bgplabs.net/feature/2-dis.md): In the IS-IS on Point-to-Point Links lab exercise, we discussed why it's better to configure Ethernet inter-router links as point-to-point links instead of leaving them configured as multi-access links.
+- [Protect IS-IS Routing Data with MD5 Authentication](https://isis.bgplabs.net/feature/3-md5.md): Like OSPF and BGP, IS-IS contains a simple mechanism to authenticate routing traffic -- IS-IS packets can include a cleartext password or an MD5- or SHA hash. Unlike OSPF, IS-IS can authenticate:
+- [Hide Transit Subnets in IS-IS Networks](https://isis.bgplabs.net/feature/4-hide-transit.md): Transit subnets (the prefixes configured on inter-router or inter-switch links) could represent a large percentage of the IP routing table in highly meshed networks. Those subnets are usually not used and thus represent pure overhead.
+- [Drain Traffic Before Node Maintenance](https://isis.bgplabs.net/feature/5-drain.md): Imagine you have a leaf-and-spine fabric with two spines. Each leaf has two equal-cost paths to every other leaf, resulting in a pretty optimal traffic distribution across all core links.
+- [Adjust IS-IS Timers](https://isis.bgplabs.net/feature/6-timers.md): Like any other (interior) routing protocol, IS-IS uses hello packets to discover adjacent routers (intermediate systems) and to detect the loss of communication with them.
+- [Route Redistribution into IS-IS](https://isis.bgplabs.net/feature/7-redistribute.md): In the ideal world, you'd run a single routing protocol on all routers in your network, and use routing protocol features like passive interfaces on the network edges.
+- [Use BFD to Speed Up IS-IS Failure Detection](https://isis.bgplabs.net/feature/8-bfd.md): In the Adjust IS-IS Timers lab exercise, you've learned how to reduce the IS-IS hello interval to improve the failure detection speed (TL&DR: don't), and how to tweak the SPF timers to minimize the overall convergence time.
+
+## Advanced
+
+- [Multilevel IS-IS Deployments](https://isis.bgplabs.net/advanced/1-multilevel.md): Like OSPF, IS-IS was designed when router memory was measured in megabytes and CPU speeds in MHz. The scalability of a routing protocol and the reduced memory footprint on the edge (access) routers were crucial.
+- [Distributing Level-2 IS-IS Routes into Level-1 Areas](https://isis.bgplabs.net/advanced/2-route-leak.md): By the end of the Multilevel IS-IS Deployments exercise, we saw that every time you use level-1 areas with multiple exit points towards the level-2 IS-IS backbone, you might end up with suboptimal inter-area routing.
+- [Summarizing Level-1 Routes into Level-2 Backbone](https://isis.bgplabs.net/advanced/3-summarization.md): In this exercise, we continue to reduce the amount of routing information in our network, this time on level-2 routers. At the same time, we'll address a critical instability issue in multilevel IS-IS networks.
+- [Suboptimal IS-IS Intra-area Routing](https://isis.bgplabs.net/advanced/4-suboptimal.md): In previous exercises, we saw that every time you use level-1 areas with multiple exit points towards the level-2 IS-IS backbone, you have the potential to create suboptimal routing.
+- [Build an SR-MPLS Network with IS-IS](https://isis.bgplabs.net/advanced/10-sr.md): Segment Routing with the MPLS dataplane is the best (control-plane) thing that has happened to MPLS in decades.
+- [Configure IS-IS Fast Reroute Using TI-LFA](https://isis.bgplabs.net/advanced/11-ti-lfa.md): Fast Reroute redirects traffic around a link or node failure before a routing protocol recalculates the best paths (more details).
+- [Configure IS-IS Flexible Algorithms](https://isis.bgplabs.net/advanced/12-delay.md): Traditional routing protocols like IS-IS and OSPF make forwarding decisions based on a single metric, typically configured or derived from interface bandwidth.
+
+## Optional
+
+- [Overview](https://isis.bgplabs.net/3-upcoming.md): A large number of IS-IS labs are already online, but we keep getting interesting ideas (example). Here are some of them:
