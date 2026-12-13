@@ -94,7 +94,7 @@ Describe the configuration tasks, using generic commands (**router isis**, **is-
 
 ## Validation
 
-You can use the **netlab validate** command if you're using *netlab* release 1.8.4 or later and run FRRouting on the external routers. This is the printout you should get after completing the lab exercise:
+You can use the **netlab validate** command if you're using *netlab* release 26.10 or later and run FRRouting on the external routers. This is the printout you should get after completing the lab exercise:
 
 ![](validate-slug.png)
 
