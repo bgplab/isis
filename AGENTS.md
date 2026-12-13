@@ -24,7 +24,7 @@ There is no application code to build; the "code" is YAML topologies, Jinja2 tem
 | `defaults.yml` | Project-wide netlab defaults pulled in by every topology (`defaults.sources.extra`): default device (`frr`), provider (`clab`), external-router device, plugin search path. |
 | `defaults-ipv6.yml` | Extra defaults (IPv6 addressing pools) used by the dual-stack labs (`basic/5-ipv6`, `feature/5-drain`, `feature/8-bfd`). |
 | `plugin/` | Project netlab plugins: `check_validate` (removes validation tests when the netlab release is older than `_validate_version`), `check_isis_type` (warns when link-level `isis.type` needs a newer netlab release), `check_static` (warns when a device can't configure static routes). |
-| `_template/` | Starting point for a new lab: `topology.yml`, `validate.yml`, `README.md`, and `index.md` (docs page skeleton). **The template is partly stale** (BGP route-server content, top-level `name:`); see "Creating a new lab". |
+| `_template/` | Starting point for a new lab: `topology.yml`, `validate.yml`, `README.md`, and `index.md` (docs page skeleton). The files describe the most common lab setup (student configures RTR, preconfigured X1 and X2) and include commented-out optional elements. |
 | `mkdocs.yml` | Site configuration and **explicit navigation**; also enables the `llms.txt` hook (see below). |
 | `_mkdocs_theme/` | Git submodule (`../mkdocs-theme.git`) with the custom MkDocs theme, shared with the other bgplabs.net sites. |
 | `_html/` | Generated site output (git-ignored). Never edit it. |
@@ -80,7 +80,7 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a number (`basi
    mkdir feature/9-newlab
    cp _template/topology.yml _template/validate.yml _template/README.md feature/9-newlab/
    ```
-   Replace the template's BGP content completely; use a recent IS-IS lab as the reference instead (`basic/1-simple-ipv4/topology.yml`, `advanced/12-delay/topology.yml`).
+   The template files describe the most common lab setup; uncomment the optional elements you need and remove the rest. Recent labs (`basic/1-simple-ipv4`, `feature/7-redistribute`, `advanced/12-delay`) are good references for other setups.
 2. **`topology.yml`**:
    - First line: a comment with the lab title (must match the docs title).
    - `defaults.sources.extra: [ ../../defaults.yml ]` (add `../../defaults-ipv6.yml` for dual-stack labs).
@@ -95,7 +95,7 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a number (`basi
    - Don't use the top-level topology `name:` attribute in new labs (older labs still have it; the newer ones don't). Link-level `name:` attributes (link descriptions) are fine. Don't use symlinks.
 3. **`validate.yml`** — tests run from the external routers using netlab validation plugins (`isis_neighbor`, `isis_prefix`, `ping`, …). Restrict tests to devices that support them (`devices: [ frr ]`). Reference addresses through the topology (`nodes.x1.loopback.ipv4`), not as literal prefixes.
 4. **`README.md`** — `# <Title>` plus a sentence linking to `../../docs/<category>/<lab>.md` (see `basic/1-simple-ipv4/README.md`).
-5. **Docs page `docs/<category>/<lab>.md`** — mirror the structure of a finished lab (references: `docs/basic/1-simple-ipv4.md`, `docs/feature/5-drain.md`):
+5. **Docs page `docs/<category>/<lab>.md`** — copy `_template/index.md`, replace the placeholders, and remove the HTML comments and the optional sections you don't need. The page structure (references: `docs/basic/1-simple-ipv4.md`, `docs/feature/5-drain.md`):
    - `# Title`, optional author byline (`By [Name](url)` followed by `{.author-byline }`), introduction, `![Lab topology](topology-<slug>.png)`
    - `## Device Requirements`
    - `## Starting the Lab` (own infrastructure or GitHub Codespaces; change directory; `netlab up`; `netlab connect`)
