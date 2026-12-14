@@ -245,6 +245,45 @@
   
   
   
+  <div class="navbar-collapse collapse card bg-secondary" style="margin-bottom: 1em;">
+    <ul class="nav flex-column">
+      <li class="nav-item">
+        
+        <a href="https://isis.bgplabs.net/" class="nav-link">Overview</a>
+        
+      
+      <ul class="nav flex-column">
+      
+      
+      <li class="nav-item">
+        
+        <a href="https://isis.bgplabs.net/1-setup" class="nav-link">Installation</a>
+        
+      
+      
+      <li class="nav-item">
+        
+        <a href="https://isis.bgplabs.net/4-codespaces" class="nav-link">GitHub Codespaces</a>
+        
+      
+      
+      <li class="nav-item">
+        
+        <a href="https://isis.bgplabs.net/3-upcoming" class="nav-link">Upcoming Labs</a>
+        
+      
+      
+      <li class="nav-item">
+        
+        <a href="https://isis.bgplabs.net/99-about" class="nav-link">About</a>
+        
+      
+      
+      </ul>
+      
+    </ul>
+  </div>
+  
   
   <div class="navbar-collapse collapse card bg-secondary" style="margin-bottom: 1em;">
     <ul class="nav flex-column">
@@ -334,14 +373,14 @@ device set to srlinux in /home/user/isis/defaults.yml
 <p>If you want to use the default settings but have never worked with FRRouting before, start with the <a href="../basic/0-frrouting/">Configuring IS-IS on FRRouting</a> exercise.</p>
 </div>
 <ul>
-<li>Use FRRouting to use the 2 CPU/8 GB codespaces VM with more extensive labs. Other containers, like Arista cEOS or Nokia SR-Linux, need more memory.</li>
+<li>Use FRRouting if you want to use the 2 CPU/8 GB codespace VM (the default). If you want to use other containers, like Arista cEOS or Nokia SR-Linux, select at least the 4-core 16GB VM when starting your codespace.</li>
 <li>Do not use FRRouting for multi-level IS-IS lab exercises. FRRouting cannot distribute level-1 IS-IS routes into level-2 topology or vice versa.</li>
 <li>Codespaces have persistent storage; you can <a href="https://blog.ipspace.net/2024/07/arista-eos-codespaces/">download and install other containers</a>.</li>
 <li>To use containers that have to be downloaded from the vendors&rsquo; website, download them onto your laptop, <a href="https://blog.ipspace.net/2024/07/arista-eos-codespaces/">drag-and-drop them into the Folders</a>, and install them <a href="https://netlab.tools/labs/clab/#container-images">like you would on a local netlab instance</a>.</li>
 <li>Virtual machines cannot be run in GitHub Codespaces, which also precludes running VMs within containers (the vrnetlab approach).</li>
 </ul>
 <h2 id="start-a-lab">Start a Lab</h2>
-<p>Once you have the codespaces up and running:</p>
+<p>Once you have the your codespace up and running:</p>
 <ul>
 <li>Click on the desired lab exercise in the README.md preview window to select the exercise folder.</li>
 <li>Right-click on the exercise folder and select &ldquo;<em>Open in Integrated Terminal</em>&rdquo; to launch a <strong>bash</strong> session in the desired directory.</li>
@@ -356,7 +395,7 @@ device set to srlinux in /home/user/isis/defaults.yml
 <p>Finally, don&rsquo;t forget to shut down the lab with <strong>netlab down</strong> and stop your codespace after you&rsquo;re done:</p>
 <ul>
 <li>Click on the blue &ldquo;<em>Codespaces</em>&rdquo; button in the bottom-left corner of the browser window.</li>
-<li>Select &ldquo;<em>Stop Current Codespace</em>&rdquo;. You should also adjust <em>idle timeout</em> and <em>default retention period</em> in <a href="https://github.com/settings/codespaces">your codespaces settings</a>.</li>
+<li>Select &ldquo;<em>Stop Current Codespace</em>&rdquo;. You should also adjust <em>idle timeout</em> and <em>default retention period</em> in <a href="https://github.com/settings/codespaces">your Codespaces settings</a>.</li>
 </ul>
 <div class="footnote">
 <hr />
