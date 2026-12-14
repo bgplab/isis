@@ -37,7 +37,7 @@ Here are a few device selection guidelines:
 !!! tip
     If you want to use the default settings but have never worked with FRRouting before, start with the [Configuring IS-IS on FRRouting](basic/0-frrouting.md) exercise.
 
-* Use FRRouting to use the 2 CPU/8 GB codespaces VM with more extensive labs. Other containers, like Arista cEOS or Nokia SR-Linux, need more memory.
+* Use FRRouting if you want to use the 2 CPU/8 GB codespace VM (the default). If you want to use other containers, like Arista cEOS or Nokia SR-Linux, select at least the 4-core 16GB VM when starting your codespace.
 * Do not use FRRouting for multi-level IS-IS lab exercises. FRRouting cannot distribute level-1 IS-IS routes into level-2 topology or vice versa.
 * Codespaces have persistent storage; you can [download and install other containers](https://blog.ipspace.net/2024/07/arista-eos-codespaces/).
 * To use containers that have to be downloaded from the vendors' website, download them onto your laptop, [drag-and-drop them into the Folders](https://blog.ipspace.net/2024/07/arista-eos-codespaces/), and install them [like you would on a local netlab instance](https://netlab.tools/labs/clab/#container-images).
@@ -45,7 +45,7 @@ Here are a few device selection guidelines:
 
 ## Start a Lab
 
-Once you have the codespaces up and running:
+Once you have the your codespace up and running:
 
 * Click on the desired lab exercise in the README.md preview window to select the exercise folder.
 * Right-click on the exercise folder and select "*Open in Integrated Terminal*" to launch a **bash** session in the desired directory.
@@ -62,4 +62,4 @@ Once you have the codespaces up and running:
 Finally, don't forget to shut down the lab with **netlab down** and stop your codespace after you're done:
 
 * Click on the blue "*Codespaces*" button in the bottom-left corner of the browser window.
-* Select "*Stop Current Codespace*". You should also adjust *idle timeout* and *default retention period* in [your codespaces settings](https://github.com/settings/codespaces).
+* Select "*Stop Current Codespace*". You should also adjust *idle timeout* and *default retention period* in [your Codespaces settings](https://github.com/settings/codespaces).

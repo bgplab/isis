@@ -15,8 +15,11 @@ This series of hands-on labs will help you master the IS-IS routing protocol con
 
 [^PC]: Some assembly required: the virtual machines or containers that we recommend to use as external IS-IS speakers are easy to download, but you'll have to build a Vagrant box or install a vendor-supplied Vagrant box or Docker container image for most other platforms. See [installation and setup](1-setup.md) for details.
 
-!!! tip
-    If this is your first visit to this site, you should start with the [Installation and Setup](1-setup.md) documentation or [run labs in GitHub codespaces](4-codespaces.md).
+Dozens of labs are already waiting for you (details below), but if this is your first visit to this site, you should start with the [Installation and Setup](1-setup.md) documentation or [run IS-IS labs in GitHub Codespaces](4-codespaces.md).
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/bgplab/isis)
+
+## Initial Lab Exercises
 
 The initial lab exercises will help you configure basic IS-IS features:
 
@@ -29,6 +32,8 @@ The initial lab exercises will help you configure basic IS-IS features:
 * [Optimize Simple IS-IS Deployments](basic/6-level-2.md)
 * [Running IS-IS Over IPv4 Unnumbered and IPv6 LLA-only Interfaces](basic/7-unnumbered.md)
 
+## IS-IS Features
+
 The next set of exercises covers individual IS-IS features:
 
 * [Passive IS-IS Interfaces](feature/1-passive.md)
@@ -40,12 +45,16 @@ The next set of exercises covers individual IS-IS features:
 * [Route Redistribution into IS-IS](feature/7-redistribute.md)
 * [Use BFD to Speed Up IS-IS Failure Detection](feature/8-bfd.md)<!--new-->
 
+## Advanced Concepts
+
 Interested in advanced concepts? How about:
 
 * [Multilevel IS-IS Deployments](advanced/1-multilevel.md)
 * [Distributing Level-2 IS-IS Routes into Level-1 Areas](advanced/2-route-leak.md)
 * [Summarizing Level-1 Routes into Level-2 Backbone](advanced/3-summarization.md)
 * [Suboptimal IS-IS Intra-area Routing](advanced/4-suboptimal.md)<!--new-->
+
+## Challenge Labs
 
 Ready for a challenge? Try to solve these lab exercises:
 

@@ -15,7 +15,7 @@ extra:
     'GitHub Codespaces': '4-codespaces'
     'Upcoming Labs': '3-upcoming'
     'About': '99-about'
-  min_extra_toc: 2
+  min_extra_toc: 6
   llmstxt:
     intro: |
       Hands-on IS-IS configuration lab exercises built with netlab (https://netlab.tools/).
