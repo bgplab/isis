@@ -1,5 +1,5 @@
 # Configure IS-IS Routing for IPv4
-
+---
 defaults.sources.extra: [ ../../defaults.yml ]
 version: '25.12.03'
 

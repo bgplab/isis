@@ -13,8 +13,8 @@ groups.validate.members: [ r2, r3 ]       # We're doing validation on these devi
 module: [ isis, bfd ]
 isis.bfd: False
 
-#plugin: [ check_validate ]
-#_include: [ validate.yml ]
+# plugin: [ check_validate ]
+# _include: [ validate.yml ]
 
 vlans:
   ethernet:
