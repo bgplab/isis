@@ -1,5 +1,5 @@
-# Configure a BGP session with an external BGP speaker
-
+# Configuring IS-IS on FRRouting
+---
 defaults.sources.extra: [ ../../defaults.yml ]
 name: frrouting
 defaults.device: frr
