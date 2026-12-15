@@ -27,7 +27,8 @@ extra:
   other:
     'BGP': 'https://bgplabs.net/'
     'EVPN/VXLAN': 'https://evpn.bgplabs.net/'
-    'SR-MPLS': 'https://github.com/ipspace/sr-workshop'
+    'SR-MPLS': 'https://sr-mpls.bgplabs.net/'
+    'SRv6': 'https://srv6.bgplabs.net/'
 
 copyright: (C) 2023–2026 Ivan Pepelnjak (ipSpace.net AG) and contributors
 plugins:
