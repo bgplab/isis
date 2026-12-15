@@ -1,7 +1,7 @@
 # Use BFD to Speed Up IS-IS Failure Detection
 ---
 defaults.sources.extra: [ ../../defaults.yml, ../../defaults-ipv6.yml ]
-version: 2.0.0
+version: '25.12.03'
 
 name: bfd
 

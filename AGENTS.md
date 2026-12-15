@@ -36,7 +36,7 @@ Some labs carry extra files in their directory: lab-local plugins (`advanced/11-
 
 ### Running a lab
 
-Requirements: netlab (1.8.4 or later; recent release recommended — many labs set a higher `version:`), plus Docker/containerlab (default provider `clab`) or libvirt/VirtualBox. See `docs/1-setup.md`.
+Requirements: netlab (25.12.03 or later; recent release recommended — many labs set a higher `version:`), plus Docker/containerlab (default provider `clab`) or libvirt/VirtualBox. See `docs/1-setup.md`.
 
 ```bash
 cd basic/1-simple-ipv4    # any lab directory
@@ -84,9 +84,9 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a number (`basi
 2. **`topology.yml`**:
    - First line: a comment with the lab title (must match the docs title).
    - `defaults.sources.extra: [ ../../defaults.yml ]` (add `../../defaults-ipv6.yml` for dual-stack labs).
-   - `version:` — the minimum netlab release the lab needs.
+   - `version:` — the minimum netlab release the lab needs (25.12.03 or later). Quote the value: unquoted, YAML reads `26.10` as the float `26.1`.
    - `plugin: [ check_validate, ... ]` when the lab has validation tests; add `check_isis_type`, `check_static`, or netlab plugins as needed.
-   - `_include: [ validate.yml ]` and `_validate_version:` (the netlab release needed by the tests) when you have validation tests.
+   - `_include: [ validate.yml ]` when you have validation tests; add a quoted `_validate_version:` only when the tests need a newer netlab release than the lab.
    - `isis.area` / `isis.type` set globally; per-node or per-link overrides as needed.
    - `groups.external.members` — the routers the student does **not** configure (preconfigured by netlab, `module: [ isis ]` on the group). In labs where the student configures IS-IS from scratch, the device under test (usually `rtr`) has no IS-IS module, but FRRouting still needs `frr.daemons: [ isisd ]` to start the IS-IS daemon.
    - Use **netlab features** (`isis.*` attributes, `frr.daemons`) instead of custom configuration templates whenever possible.

@@ -1,7 +1,7 @@
 # IS-IS on Point-to-Point Links
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
-version: 1.8.4
+version: '25.12.03'
 
 name: p2p
 

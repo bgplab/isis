@@ -4,9 +4,8 @@ defaults.sources.extra: [ ../../defaults.yml ]
 name: redistribute
 
 plugin: [ check_validate, check_static ]
-version: 2.0.0
+version: '25.12.03'
 
-#_validate_version: 1.8.3
 _include: [ validate.yml ]
 
 groups:
