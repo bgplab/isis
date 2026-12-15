@@ -94,7 +94,7 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a number (`basi
    - `message:` — tells the user the lab is ready and which node to connect to.
    - Don't use the top-level topology `name:` attribute in new labs (older labs still have it; the newer ones don't). Link-level `name:` attributes (link descriptions) are fine. Don't use symlinks.
 3. **`validate.yml`** — tests run from the external routers using netlab validation plugins (`isis_neighbor`, `isis_prefix`, `ping`, …). Restrict tests to devices that support them (`devices: [ frr ]`). Reference addresses through the topology (`nodes.x1.loopback.ipv4`), not as literal prefixes.
-4. **`README.md`** — `# <Title>` plus a sentence linking to `../../docs/<category>/<lab>.md` (see `basic/1-simple-ipv4/README.md`).
+4. **`README.md`** — `# <Title>`, a sentence linking to `../../docs/<category>/<lab>.md`, and the topology diagram (`![Lab topology](../../docs/<category>/topology-<slug>.png)`; see `basic/1-simple-ipv4/README.md`).
 5. **Docs page `docs/<category>/<lab>.md`** — copy `_template/index.md`, replace the placeholders, and remove the HTML comments and the optional sections you don't need. The page structure (references: `docs/basic/1-simple-ipv4.md`, `docs/feature/5-drain.md`):
    - `# Title`, optional author byline (`By [Name](url)` followed by `{.author-byline }`), introduction, `![Lab topology](topology-<slug>.png)`
    - `## Device Requirements`
