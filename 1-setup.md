@@ -6,7 +6,7 @@ title: Installation and Setup
 It's easiest to use the IS-IS labs with _[netlab](https://netlab.tools/)_. Still, you can use most of them (potentially with slightly reduced functionality) with any other virtual lab environment or on physical gear. For the rest of this document, we'll assume you decided to use _netlab_; if you want to set up your lab in some other way, read the [Manual Setup](https://bgplabs.net/external/) section of the BGP Labs documentation.
 
 !!! Warning
-    IS-IS labs work best with _netlab_ release 2.0.0 or later (some lab exercises require a more recent _netlab_ release). If you're using an earlier release, please upgrade with `pip3 install --upgrade networklab`.
+    IS-IS labs work best with _netlab_ release 25.12.03 or later (some lab exercises require a more recent _netlab_ release). If you're using an earlier release, please upgrade with `pip3 install --upgrade networklab`.
 
 ## Select the Network Devices You Will Work With
 
