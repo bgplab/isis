@@ -1,3 +1,6 @@
+---
+description: "Explore IS-IS router settings, adjacencies, the LSP database, and LSP fragments with show commands on FRRouting and Arista EOS."
+---
 # Explore IS-IS Data Structures
 
 You'll explore IS-IS adjacencies and the IS-IS [LSP database](#lspdb) (LSPDB)[^LSPDB] in this lab. We'll use the topology from the [Configure IS-IS Routing for IPv4](1-simple-ipv4.md) lab exercise:

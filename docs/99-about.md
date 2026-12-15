@@ -1,3 +1,6 @@
+---
+description: "The history of the Open-Source IS-IS Configuration Labs project, how it uses netlab to build the labs, and how you can contribute to it."
+---
 # About the Project
 
 In 2023, I started the [Open-Source BGP Labs project](https://bgplabs.net/) to recreate the labs I created in the early 1990s. As I [posted a status update a year later](https://blog.ipspace.net/2024/07/bgp-labs-year-later/), Henk Smit [made an excellent suggestion](https://blog.ipspace.net/2024/07/bgp-labs-year-later/#2330):

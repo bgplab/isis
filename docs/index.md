@@ -1,4 +1,5 @@
 ---
+description: "Hands-on IS-IS configuration labs for Arista, Cisco, Juniper, Nokia, FRRouting and other devices, from basic adjacencies to multilevel routing and SR-MPLS."
 title: Labs Overview
 ---
 # Open-Source IS-IS Configuration Labs

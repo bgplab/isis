@@ -1,3 +1,6 @@
+---
+description: "See how the default level-1-2 IS-IS router type duplicates routing information in a single-area network, and configure the routers as level-2-only routers."
+---
 # Optimize Simple IS-IS Deployments
 
 In the [Configure IS-IS Routing for IPv4](1-simple-ipv4.md) lab exercise, I told you to configure the routers as *level-2 intermediate systems* and promised a detailed explanation in a follow-up lab exercise. It's time to open that can of worms.

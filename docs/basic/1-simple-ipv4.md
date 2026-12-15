@@ -1,3 +1,6 @@
+---
+description: "Add a router to an existing IS-IS network: start the IS-IS routing process, assign a NET, and enable IPv4 IS-IS routing on its interfaces."
+---
 # Configure IS-IS Routing for IPv4
 
 We'll start with the simplest possible scenario: we're adding a new router to an existing IS-IS network and have to configure IS-IS routing on it.
