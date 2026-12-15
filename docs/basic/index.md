@@ -1,3 +1,6 @@
+---
+description: "Basic IS-IS labs: configure IS-IS routing for IPv4 and IPv6, explore IS-IS data structures, and use point-to-point links, metrics, and unnumbered interfaces."
+---
 # Deploy IS-IS in Your Network
 
 The first set of the IS-IS labs focuses on the configuration, monitoring, and troubleshooting of basic IS-IS features:

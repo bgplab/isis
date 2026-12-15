@@ -1,3 +1,6 @@
+---
+description: "IS-IS lab exercises we plan to add: level-specific passwords, LSP database behavior, SRv6, two-way redistribution, and adjacency troubleshooting."
+---
 # Upcoming Labs
 
 A large number of IS-IS labs are [already online](index.md), but we keep getting interesting ideas ([example](https://github.com/bgplab/isis/issues/4)). Here are some of them:

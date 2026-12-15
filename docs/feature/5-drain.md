@@ -1,3 +1,6 @@
+---
+description: "Use the IS-IS overload bit to drain traffic from a spine switch in a leaf-and-spine fabric before taking it down for maintenance."
+---
 # Drain Traffic Before Node Maintenance
 
 Imagine you have a leaf-and-spine fabric with two spines. Each leaf has two equal-cost paths to every other leaf, resulting in a pretty optimal traffic distribution across all core links. 

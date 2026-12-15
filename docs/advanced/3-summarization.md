@@ -1,3 +1,6 @@
+---
+description: "Summarize level-1 IS-IS prefixes into the level-2 backbone to shrink routing tables and stop level-1 reachability changes from spilling into the backbone."
+---
 # Summarizing Level-1 Routes into Level-2 Backbone
 
 By [Dan Partelly](https://github.com/DanPartelly)

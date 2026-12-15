@@ -1,3 +1,6 @@
+---
+description: "Redistribute connected subnets and static routes into IS-IS, and learn why passive interfaces are usually a better choice."
+---
 # Route Redistribution into IS-IS
 
 In the ideal world, you'd run a single routing protocol on all routers in your network, and use routing protocol features like *[passive interfaces](1-passive.md)* on the network edges.

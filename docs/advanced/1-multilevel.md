@@ -1,3 +1,6 @@
+---
+description: "Build a multilevel IS-IS network with a level-1 area and a level-2 backbone: router and circuit types, default routing, and suboptimal inter-area routing."
+---
 # Multilevel IS-IS Deployments
 
 By [Dan Partelly](https://github.com/DanPartelly)

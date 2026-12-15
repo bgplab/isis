@@ -1,3 +1,6 @@
+---
+description: "Change IS-IS interface metrics to steer traffic away from a low-speed link, and learn the differences between narrow, wide, and transitional metrics."
+---
 # Using IS-IS Metrics
 
 Like OSPF, IS-IS uses interface costs (called *link metrics*) to calculate the best path toward destination IP prefixes. Unlike OSPF, the default metrics are fixed (usually set to 10) and do not reflect the interface bandwidth.

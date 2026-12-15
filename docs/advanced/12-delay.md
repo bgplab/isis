@@ -1,3 +1,6 @@
+---
+description: "Challenge lab: use IS-IS Flexible Algorithms and SR-MPLS to send latency-sensitive traffic over low-delay paths while other traffic uses the IGP metric."
+---
 # Configure IS-IS Flexible Algorithms
 
 By [Dan Partelly](https://github.com/DanPartelly)

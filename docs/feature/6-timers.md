@@ -1,3 +1,6 @@
+---
+description: "Reduce IS-IS hello timers and the advertised hold time to speed up neighbor loss detection, and explore the SPF, LSP generation, and CSNP timers."
+---
 # Adjust IS-IS Timers
 
 Like any other (interior) routing protocol, IS-IS uses hello packets to discover adjacent routers (intermediate systems) and to detect the loss of communication with them.

@@ -1,3 +1,6 @@
+---
+description: "Check and start the IS-IS daemon on FRRouting virtual machines or containers, and use the vtysh CLI, sudo, and output filters to inspect FRRouting."
+---
 # Configuring IS-IS on FRRouting
 
 Most networking devices[^CL] use a configuration command line interface (CLI) to interact with the end-user. The CLI usually provides **show** commands to inspect the state of the device and a configuration mode that allows the user to configure the device.

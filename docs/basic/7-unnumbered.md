@@ -1,3 +1,6 @@
+---
+description: "Migrate IS-IS point-to-point and LAN interfaces to unnumbered IPv4 and LLA-only IPv6 addressing, and check whether IS-IS routing still works."
+---
 # Running IS-IS Over Unnumbered/LLA-only Interfaces
 
 IS-IS does not use IPv4 or IPv6 to exchange routing information. It uses a [dedicated layer-3 protocol](https://blog.ipspace.net/2009/06/is-is-is-not-running-over-clnp/) (it has its own 802.1 Service Access Point -- SAP) and transports IPv4/IPv6 information only in various TLVs inside the LSPs.

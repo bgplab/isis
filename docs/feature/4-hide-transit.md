@@ -1,3 +1,6 @@
+---
+description: "Shrink IS-IS LSPs and routing tables by not advertising transit (inter-router link) subnets while keeping the LAN subnets reachable."
+---
 # Hide Transit Subnets in IS-IS Networks
 
 Transit subnets (the prefixes configured on inter-router or inter-switch links) could represent a large percentage of the IP routing table in highly meshed networks. Those subnets are usually not used[^LB] and thus represent pure overhead. Removing them from the IS-IS LSPs would reduce the LSP size and improve the forwarding table convergence time[^FPI]. That's what you'll do in this lab exercise.

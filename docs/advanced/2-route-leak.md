@@ -1,3 +1,6 @@
+---
+description: "Fix suboptimal inter-area routing by distributing level-2 IS-IS prefixes into a level-1 area (RFC 5302 route leaking)."
+---
 # Distributing Level-2 IS-IS Routes into Level-1 Areas
 
 By [Dan Partelly](https://github.com/DanPartelly)

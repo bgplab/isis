@@ -1,3 +1,6 @@
+---
+description: "Run the IS-IS labs in a free GitHub Codespace: create the codespace, select the lab devices, and start, use, and stop the labs from the browser."
+---
 # Use GitHub Codespaces
 
 You can run IS-IS labs in (free[^UTAP]) [GitHub codespaces](https://docs.github.com/en/codespaces/overview); all you need is a GitHub account:
