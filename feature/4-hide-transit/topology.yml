@@ -1,4 +1,4 @@
-# Hide transit subnets
+# Hide Transit Subnets
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 version: '25.12.03'

@@ -1,4 +1,4 @@
-# Running IS-IS Over Unnumbered Interfaces
+# Running IS-IS over Unnumbered Interfaces
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 addressing:
@@ -20,5 +20,5 @@ nodes: [ r1, r2, r3, r4 ]
 links: [ r1-r2-r3, r3-r4 ]
 
 message: |
-  The "Running IS-IS Over Unnumbered Interfaces" lab is ready. Connect to your
+  The "Running IS-IS over Unnumbered Interfaces" lab is ready. Connect to your
   devices with "netlab connect".

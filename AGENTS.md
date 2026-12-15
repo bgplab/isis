@@ -121,7 +121,7 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a number (`basi
 - Node names are lowercase in commands (`netlab connect rtr`) and uppercase in prose (RTR, X1).
 - MkDocs extensions available: footnotes, abbreviations, admonitions (`!!! Tip`, `!!! Warning`), `def_list`, `attr_list` (`{#anchor}`, `{ .code-caption }` before a printout), `sane_lists`, `smarty`, `nl2br`.
 - Printouts in fenced code blocks, usually taken from FRRouting or Arista EOS.
-- Keep titles consistent across the topology comment, the lab README, the docs page, `mkdocs.yml`, and the index pages.
+- Keep titles consistent across the topology comment, the lab README, the docs page, `mkdocs.yml`, and the index pages. Capitalize titles and headings according to the Chicago Manual of Style (18th edition): capitalize the first and last words and all major words; lowercase articles (a, an, the), coordinating conjunctions (and, but, for, or, nor), *to* and *as*, and prepositions of four or fewer letters (in, into, on, over, with); capitalize longer prepositions (Across, Between, Through) and both parts of hyphenated words (Intra-Area, LLA-Only); for example, "Running IS-IS over Unnumbered Interfaces" and "Suboptimal IS-IS Intra-Area Routing". Index-page list items that continue a sentence ("you'll learn how to: [establish an EBGP session](...)") are not titles.
 
 ## Things to avoid
 

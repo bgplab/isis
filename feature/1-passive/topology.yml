@@ -1,4 +1,4 @@
-# Passive IS-IS interfaces
+# Passive IS-IS Interfaces
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 version: '25.12.03'
