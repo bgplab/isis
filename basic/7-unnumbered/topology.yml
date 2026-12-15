@@ -6,7 +6,7 @@ addressing:
   loopback.ipv6: 2001:db8:cafe::/48
   lan.ipv6: 2001:db8:21::/48
 
-version: 1.8.4
+version: '25.12.03'
 
 name: unnumbered
 

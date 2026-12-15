@@ -9,7 +9,7 @@ version: '26.10'                        # Minimum netlab release needed to run t
 # Remove the validation-related settings if the lab has no validation tests
 plugin: [ check_validate ]              # Add check_isis_type or check_static if needed
 _include: [ validate.yml ]
-_validate_version: '26.10'              # Minimum netlab release needed for the validation tests
+# _validate_version: '26.10'            # Only when the validation tests need a newer netlab release than the lab
 
 # Global IS-IS parameters (inherited by all nodes running IS-IS)
 isis.area: '49.0001'

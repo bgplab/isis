@@ -6,7 +6,7 @@ defaults.isis.attributes:
     area: str
     domain: str
   interface.password: str
-version: 1.9.2
+version: '25.12.03'
 
 name: md5
 
@@ -15,7 +15,6 @@ isis.area: '49.0001'
 module: [ isis ]
 plugin: [ check_validate, check.config ]
 _include: [ validate.yml ]
-_validate_version: 1.9.2
 
 groups:
   external:
