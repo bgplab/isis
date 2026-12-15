@@ -10,47 +10,47 @@ in the <category>/<lab> directory of the repository.
 
 ## Home
 
-- [Labs Overview](https://isis.bgplabs.net/index.md): This series of hands-on labs will help you master the IS-IS routing protocol configuration on a platform of your choice, including:
-- [About the Project](https://isis.bgplabs.net/99-about.md): In 2023, I started the Open-Source BGP Labs project to recreate the labs I created in the early 1990s. As I posted a status update a year later, Henk Smit made an excellent suggestion:
+- [Labs Overview](https://isis.bgplabs.net/index.md): Hands-on IS-IS configuration labs for Arista, Cisco, Juniper, Nokia, FRRouting and other devices, from basic adjacencies to multilevel routing and SR-MPLS.
+- [About the Project](https://isis.bgplabs.net/99-about.md): The history of the Open-Source IS-IS Configuration Labs project, how it uses netlab to build the labs, and how you can contribute to it.
 
 ## Installation
 
 - [Installation and Setup](https://isis.bgplabs.net/1-setup.md): It's easiest to use the IS-IS labs with netlab. Still, you can use most of them (potentially with slightly reduced functionality) with any other virtual lab environment or on physical gear.
-- [Use GitHub Codespaces](https://isis.bgplabs.net/4-codespaces.md): You can run IS-IS labs in (free) GitHub codespaces; all you need is a GitHub account:
+- [Use GitHub Codespaces](https://isis.bgplabs.net/4-codespaces.md): Run the IS-IS labs in a free GitHub Codespace: create the codespace, select the lab devices, and start, use, and stop the labs from the browser.
 
 ## Basics
 
-- [Overview](https://isis.bgplabs.net/basic/index.md): The first set of the IS-IS labs focuses on the configuration, monitoring, and troubleshooting of basic IS-IS features:
-- [Configuring IS-IS on FRRouting](https://isis.bgplabs.net/basic/0-frrouting.md): Most networking devices use a configuration command line interface (CLI) to interact with the end-user. The CLI usually provides show commands to inspect the state of the device and a configuration mode that allows the user to configure the device.
-- [Configure IS-IS Routing for IPv4](https://isis.bgplabs.net/basic/1-simple-ipv4.md): We'll start with the simplest possible scenario: we're adding a new router to an existing IS-IS network and have to configure IS-IS routing on it.
-- [Explore IS-IS Data Structures](https://isis.bgplabs.net/basic/2-explore.md): You'll explore IS-IS adjacencies and the IS-IS LSP database (LSPDB) in this lab. We'll use the topology from the Configure IS-IS Routing for IPv4 lab exercise:
-- [IS-IS on Point-to-Point Links](https://isis.bgplabs.net/basic/3-p2p.md): In the Configure IS-IS Routing for IPv4 lab exercise, I told you to configure the links as point-to-point links and promised a detailed explanation in a follow-up lab exercise.
-- [Using IS-IS Metrics](https://isis.bgplabs.net/basic/4-metric.md): Like OSPF, IS-IS uses interface costs (called link metrics) to calculate the best path toward destination IP prefixes. Unlike OSPF, the default metrics are fixed (usually set to 10) and do not reflect the interface bandwidth.
-- [Dual-Stack (IPv4+IPv6) IS-IS Routing](https://isis.bgplabs.net/basic/5-ipv6.md): Adding IPv6 support to IS-IS seems like a no-brainer. The data structures describing the network topology are extensible, and we already have TLVs for links and IPv4 prefixes. Let's add IPv6 prefixes and call it a day.
-- [Optimize Simple IS-IS Deployments](https://isis.bgplabs.net/basic/6-level-2.md): In the Configure IS-IS Routing for IPv4 lab exercise, I told you to configure the routers as level-2 intermediate systems and promised a detailed explanation in a follow-up lab exercise. It's time to open that can of worms.
-- [Running IS-IS Over Unnumbered/LLA-only Interfaces](https://isis.bgplabs.net/basic/7-unnumbered.md): IS-IS does not use IPv4 or IPv6 to exchange routing information. It uses a dedicated layer-3 protocol (it has its own 802.1 Service Access Point -- SAP) and transports IPv4/IPv6 information only in various TLVs inside the LSPs.
+- [Overview](https://isis.bgplabs.net/basic/index.md): Basic IS-IS labs: configure IS-IS routing for IPv4 and IPv6, explore IS-IS data structures, and use point-to-point links, metrics, and unnumbered interfaces.
+- [Configuring IS-IS on FRRouting](https://isis.bgplabs.net/basic/0-frrouting.md): Check and start the IS-IS daemon on FRRouting virtual machines or containers, and use the vtysh CLI, sudo, and output filters to inspect FRRouting.
+- [Configure IS-IS Routing for IPv4](https://isis.bgplabs.net/basic/1-simple-ipv4.md): Add a router to an existing IS-IS network: start the IS-IS routing process, assign a NET, and enable IPv4 IS-IS routing on its interfaces.
+- [Explore IS-IS Data Structures](https://isis.bgplabs.net/basic/2-explore.md): Explore IS-IS router settings, adjacencies, the LSP database, and LSP fragments with show commands on FRRouting and Arista EOS.
+- [IS-IS on Point-to-Point Links](https://isis.bgplabs.net/basic/3-p2p.md): Compare multi-access and point-to-point IS-IS links (DIS election, pseudonode LSPs, three-way handshake) and see why Ethernet links should be point-to-point.
+- [Using IS-IS Metrics](https://isis.bgplabs.net/basic/4-metric.md): Change IS-IS interface metrics to steer traffic away from a low-speed link, and learn the differences between narrow, wide, and transitional metrics.
+- [Dual-Stack (IPv4+IPv6) IS-IS Routing](https://isis.bgplabs.net/basic/5-ipv6.md): Add IPv6 to an IPv4 IS-IS network, see why single-topology routing breaks when a link does not run IPv6, and fix it with multi-topology IS-IS.
+- [Optimize Simple IS-IS Deployments](https://isis.bgplabs.net/basic/6-level-2.md): See how the default level-1-2 IS-IS router type duplicates routing information in a single-area network, and configure the routers as level-2-only routers.
+- [Running IS-IS Over Unnumbered/LLA-only Interfaces](https://isis.bgplabs.net/basic/7-unnumbered.md): Migrate IS-IS point-to-point and LAN interfaces to unnumbered IPv4 and LLA-only IPv6 addressing, and check whether IS-IS routing still works.
 
 ## Features
 
-- [Passive IS-IS Interfaces](https://isis.bgplabs.net/feature/1-passive.md): Running an IGP on an untrusted network edge is a bad idea. Unless you take extra security measures like MD5 passwords, an intruder can establish an IGP adjacency with your router and insert any prefix they wish into your network.
-- [Influence the Designated IS Election](https://isis.bgplabs.net/feature/2-dis.md): In the IS-IS on Point-to-Point Links lab exercise, we discussed why it's better to configure Ethernet inter-router links as point-to-point links instead of leaving them configured as multi-access links.
-- [Protect IS-IS Routing Data with MD5 Authentication](https://isis.bgplabs.net/feature/3-md5.md): Like OSPF and BGP, IS-IS contains a simple mechanism to authenticate routing traffic -- IS-IS packets can include a cleartext password or an MD5- or SHA hash. Unlike OSPF, IS-IS can authenticate:
-- [Hide Transit Subnets in IS-IS Networks](https://isis.bgplabs.net/feature/4-hide-transit.md): Transit subnets (the prefixes configured on inter-router or inter-switch links) could represent a large percentage of the IP routing table in highly meshed networks. Those subnets are usually not used and thus represent pure overhead.
-- [Drain Traffic Before Node Maintenance](https://isis.bgplabs.net/feature/5-drain.md): Imagine you have a leaf-and-spine fabric with two spines. Each leaf has two equal-cost paths to every other leaf, resulting in a pretty optimal traffic distribution across all core links.
-- [Adjust IS-IS Timers](https://isis.bgplabs.net/feature/6-timers.md): Like any other (interior) routing protocol, IS-IS uses hello packets to discover adjacent routers (intermediate systems) and to detect the loss of communication with them.
-- [Route Redistribution into IS-IS](https://isis.bgplabs.net/feature/7-redistribute.md): In the ideal world, you'd run a single routing protocol on all routers in your network, and use routing protocol features like passive interfaces on the network edges.
-- [Use BFD to Speed Up IS-IS Failure Detection](https://isis.bgplabs.net/feature/8-bfd.md): In the Adjust IS-IS Timers lab exercise, you've learned how to reduce the IS-IS hello interval to improve the failure detection speed (TL&DR: don't), and how to tweak the SPF timers to minimize the overall convergence time.
+- [Passive IS-IS Interfaces](https://isis.bgplabs.net/feature/1-passive.md): Stop an intruder from establishing an IS-IS adjacency with your edge router by making customer-facing interfaces passive while still advertising their subnets.
+- [Influence the Designated IS Election](https://isis.bgplabs.net/feature/2-dis.md): Set IS-IS priorities on a multi-access segment to make the hub router the Designated Intermediate System (DIS) and keep spoke routers from becoming one.
+- [Protect IS-IS Routing Data with MD5 Authentication](https://isis.bgplabs.net/feature/3-md5.md): Configure IS-IS interface, area, and domain passwords to authenticate hello packets and level-1 and level-2 LSPs with MD5.
+- [Hide Transit Subnets in IS-IS Networks](https://isis.bgplabs.net/feature/4-hide-transit.md): Shrink IS-IS LSPs and routing tables by not advertising transit (inter-router link) subnets while keeping the LAN subnets reachable.
+- [Drain Traffic Before Node Maintenance](https://isis.bgplabs.net/feature/5-drain.md): Use the IS-IS overload bit to drain traffic from a spine switch in a leaf-and-spine fabric before taking it down for maintenance.
+- [Adjust IS-IS Timers](https://isis.bgplabs.net/feature/6-timers.md): Reduce IS-IS hello timers and the advertised hold time to speed up neighbor loss detection, and explore the SPF, LSP generation, and CSNP timers.
+- [Route Redistribution into IS-IS](https://isis.bgplabs.net/feature/7-redistribute.md): Redistribute connected subnets and static routes into IS-IS, and learn why passive interfaces are usually a better choice.
+- [Use BFD to Speed Up IS-IS Failure Detection](https://isis.bgplabs.net/feature/8-bfd.md): Combine BFD with IS-IS to detect failures on the path between two routers in less than a second.
 
 ## Advanced
 
-- [Multilevel IS-IS Deployments](https://isis.bgplabs.net/advanced/1-multilevel.md): Like OSPF, IS-IS was designed when router memory was measured in megabytes and CPU speeds in MHz. The scalability of a routing protocol and the reduced memory footprint on the edge (access) routers were crucial.
-- [Distributing Level-2 IS-IS Routes into Level-1 Areas](https://isis.bgplabs.net/advanced/2-route-leak.md): By the end of the Multilevel IS-IS Deployments exercise, we saw that every time you use level-1 areas with multiple exit points towards the level-2 IS-IS backbone, you might end up with suboptimal inter-area routing.
-- [Summarizing Level-1 Routes into Level-2 Backbone](https://isis.bgplabs.net/advanced/3-summarization.md): In this exercise, we continue to reduce the amount of routing information in our network, this time on level-2 routers. At the same time, we'll address a critical instability issue in multilevel IS-IS networks.
-- [Suboptimal IS-IS Intra-area Routing](https://isis.bgplabs.net/advanced/4-suboptimal.md): In previous exercises, we saw that every time you use level-1 areas with multiple exit points towards the level-2 IS-IS backbone, you have the potential to create suboptimal routing.
-- [Build an SR-MPLS Network with IS-IS](https://isis.bgplabs.net/advanced/10-sr.md): Segment Routing with the MPLS dataplane is the best (control-plane) thing that has happened to MPLS in decades.
-- [Configure IS-IS Fast Reroute Using TI-LFA](https://isis.bgplabs.net/advanced/11-ti-lfa.md): Fast Reroute redirects traffic around a link or node failure before a routing protocol recalculates the best paths (more details).
-- [Configure IS-IS Flexible Algorithms](https://isis.bgplabs.net/advanced/12-delay.md): Traditional routing protocols like IS-IS and OSPF make forwarding decisions based on a single metric, typically configured or derived from interface bandwidth.
+- [Multilevel IS-IS Deployments](https://isis.bgplabs.net/advanced/1-multilevel.md): Build a multilevel IS-IS network with a level-1 area and a level-2 backbone: router and circuit types, default routing, and suboptimal inter-area routing.
+- [Distributing Level-2 IS-IS Routes into Level-1 Areas](https://isis.bgplabs.net/advanced/2-route-leak.md): Fix suboptimal inter-area routing by distributing level-2 IS-IS prefixes into a level-1 area (RFC 5302 route leaking).
+- [Summarizing Level-1 Routes into Level-2 Backbone](https://isis.bgplabs.net/advanced/3-summarization.md): Summarize level-1 IS-IS prefixes into the level-2 backbone to shrink routing tables and stop level-1 reachability changes from spilling into the backbone.
+- [Suboptimal IS-IS Intra-area Routing](https://isis.bgplabs.net/advanced/4-suboptimal.md): Explore how level-1 area design causes suboptimal IS-IS intra-area routing, fix it, and see what happens when a level-1 area partitions.
+- [Build an SR-MPLS Network with IS-IS](https://isis.bgplabs.net/advanced/10-sr.md): Challenge lab: build a BGP-free SR-MPLS core in which IS-IS advertises MPLS labels (segment identifiers), replacing LDP.
+- [Configure IS-IS Fast Reroute Using TI-LFA](https://isis.bgplabs.net/advanced/11-ti-lfa.md): Challenge lab: configure IS-IS fast reroute with Topology-Independent LFA (TI-LFA) and SR-MPLS in a topology where plain LFA cannot protect traffic.
+- [Configure IS-IS Flexible Algorithms](https://isis.bgplabs.net/advanced/12-delay.md): Challenge lab: use IS-IS Flexible Algorithms and SR-MPLS to send latency-sensitive traffic over low-delay paths while other traffic uses the IGP metric.
 
 ## Optional
 
-- [Overview](https://isis.bgplabs.net/3-upcoming.md): A large number of IS-IS labs are already online, but we keep getting interesting ideas (example). Here are some of them:
+- [Overview](https://isis.bgplabs.net/3-upcoming.md): IS-IS lab exercises we plan to add: level-specific passwords, LSP database behavior, SRv6, two-way redistribution, and adjacency troubleshooting.

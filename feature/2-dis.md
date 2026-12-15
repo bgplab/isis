@@ -1,3 +1,6 @@
+---
+description: "Set IS-IS priorities on a multi-access segment to make the hub router the Designated Intermediate System (DIS) and keep spoke routers from becoming one."
+---
 # Influence the Designated IS Election
 
 In the [IS-IS on Point-to-Point Links](../basic/3-p2p.md) lab exercise, we discussed why it's better to configure Ethernet inter-router links as point-to-point links instead of leaving them configured as multi-access links. However, even though a large majority of core Ethernet links connect two routers, you might encounter situations where you have to connect routers to a multi-access network, for example, when building a private WAN network on top of Carrier Ethernet E-LAN service.

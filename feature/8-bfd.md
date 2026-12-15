@@ -1,3 +1,6 @@
+---
+description: "Combine BFD with IS-IS to detect failures on the path between two routers in less than a second."
+---
 # Use BFD to Speed Up IS-IS Failure Detection
 
 In the [Adjust IS-IS Timers](6-timers.md) lab exercise, you've learned how to reduce the IS-IS hello interval to improve the failure detection speed (TL&DR: don't), and how to tweak the SPF timers to minimize the overall convergence time. 

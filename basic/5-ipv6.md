@@ -1,3 +1,6 @@
+---
+description: "Add IPv6 to an IPv4 IS-IS network, see why single-topology routing breaks when a link does not run IPv6, and fix it with multi-topology IS-IS."
+---
 # Dual-Stack (IPv4+IPv6) IS-IS Routing
 
 Adding IPv6 support to IS-IS seems like a no-brainer. The data structures describing the network topology are extensible, and we already have TLVs for links and IPv4 prefixes. Let's add IPv6 prefixes and call it a day. That's the approach taken by [RFC 5308](https://datatracker.ietf.org/doc/html/rfc5308). Unfortunately, the devil usually hides in the seemingly irrelevant details, and we'll explore those in this lab exercise.

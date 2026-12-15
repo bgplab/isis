@@ -1,3 +1,6 @@
+---
+description: "Challenge lab: configure IS-IS fast reroute with Topology-Independent LFA (TI-LFA) and SR-MPLS in a topology where plain LFA cannot protect traffic."
+---
 # Configure IS-IS Fast Reroute Using TI-LFA
 
 *[Fast Reroute](https://blog.ipspace.net/2020/12/fast-failover-techniques/)* redirects traffic around a link or node failure before a routing protocol recalculates the best paths ([more details](https://blog.ipspace.net/series/fast-failover/)). It was traditionally implemented with traffic engineering tunnels and later with a much simpler *[Loop Free Alternate](https://blog.ipspace.net/2012/01/loop-free-alternate-ospf-meets-eigrp/)*  (LFA) that immediately uses the next best path *when that path is guaranteed to be loop-free*.

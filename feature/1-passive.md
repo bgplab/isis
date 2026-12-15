@@ -1,3 +1,6 @@
+---
+description: "Stop an intruder from establishing an IS-IS adjacency with your edge router by making customer-facing interfaces passive while still advertising their subnets."
+---
 # Passive IS-IS Interfaces
 
 Running an IGP on an untrusted network edge[^WET] is a bad idea. Unless you take extra security measures like MD5 passwords[^CTP], an intruder can establish an IGP adjacency with your router and insert any prefix they wish into your network[^POP3].
