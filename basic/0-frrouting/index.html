@@ -98,7 +98,7 @@
 </li>
                                     
 <li>
-    <a href="../7-unnumbered/" class="dropdown-item">Running IS-IS Over Unnumbered/LLA-only Interfaces</a>
+    <a href="../7-unnumbered/" class="dropdown-item">Running IS-IS over Unnumbered/LLA-Only Interfaces</a>
 </li>
                                 </ul>
                             </li>
@@ -156,7 +156,7 @@
 </li>
                                     
 <li>
-    <a href="../../advanced/4-suboptimal/" class="dropdown-item">Suboptimal IS-IS Intra-area Routing</a>
+    <a href="../../advanced/4-suboptimal/" class="dropdown-item">Suboptimal IS-IS Intra-Area Routing</a>
 </li>
                                     
 <li>
@@ -245,7 +245,7 @@
         <ul class="nav flex-column">
         </ul>
       </li>
-      <li class="nav-item" data-level="2"><a href="#sudo" class="nav-link">To Sudo Or Not to Sudo</a>
+      <li class="nav-item" data-level="2"><a href="#sudo" class="nav-link">To Sudo or Not to Sudo</a>
         <ul class="nav flex-column">
         </ul>
       </li>
@@ -362,7 +362,7 @@ root@rtr:/# exit
 </code></pre>
 <p>After enabling the IS-IS daemon and restarting FRR, you should see the <code>isisd</code> process in the <code>ps -ef</code> printout or the IS-IS daemon mentioned in the <code>sudo systemctl status frr.service</code> printout.</p>
 <h2 id="vtysh">Work with the FRRouting CLI</h2>
-<p>FRRouting suite includes a virtual shell (<em>vtysh</em>) closely resembling industry-standard CLI<sup id="fnref:ISC"><a class="footnote-ref" href="#fn:ISC">8</a></sup>. It has to be started from the Linux command line with the vtysh command. The <code>vtysh</code> CLI has to run as the root user unless you change the FRR-related permissions to allow a regular user to use it. The usual command to start the <em>vtysh</em> is thus <code>sudo vtysh</code> on FRRouting virtual machines and <code>vtysh</code> (because you&rsquo;re already logged in as root) on FRRouting containers (see also: <a href="#sudo">To Sudo Or Not to Sudo</a>).</p>
+<p>FRRouting suite includes a virtual shell (<em>vtysh</em>) closely resembling industry-standard CLI<sup id="fnref:ISC"><a class="footnote-ref" href="#fn:ISC">8</a></sup>. It has to be started from the Linux command line with the vtysh command. The <code>vtysh</code> CLI has to run as the root user unless you change the FRR-related permissions to allow a regular user to use it. The usual command to start the <em>vtysh</em> is thus <code>sudo vtysh</code> on FRRouting virtual machines and <code>vtysh</code> (because you&rsquo;re already logged in as root) on FRRouting containers (see also: <a href="#sudo">To Sudo or Not to Sudo</a>).</p>
 <pre><code class="language-bash">r2(bash)#sudo vtysh
 
 Hello, this is FRRouting (version 9.1_git).
@@ -406,7 +406,7 @@ r2# configure
 r2(config)# router isis Gandalf
 r2(config-router)#
 </code></pre>
-<h2 id="sudo">To Sudo Or Not to Sudo</h2>
+<h2 id="sudo">To Sudo or Not to Sudo</h2>
 <p>The <em>vtysh</em> usually has to run as the <strong>root</strong> user, so you should start it with the <code>sudo vtysh</code> command. Unfortunately, things are never as simple as they look in the Linux world:</p>
 <ul>
 <li>When using SSH, you log into an FRRouting virtual machine as a regular user (user <em>vagrant</em> in <em>netlab</em>-created labs) and have to use the <code>sudo</code> command to start <em>vtysh</em>.</li>

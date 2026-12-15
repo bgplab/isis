@@ -31,7 +31,7 @@ The initial lab exercises will help you configure basic IS-IS features:
 * [Using IS-IS Metrics](basic/4-metric.md)
 * [Dual-Stack (IPv4+IPv6) IS-IS Routing](basic/5-ipv6.md)
 * [Optimize Simple IS-IS Deployments](basic/6-level-2.md)
-* [Running IS-IS Over IPv4 Unnumbered and IPv6 LLA-only Interfaces](basic/7-unnumbered.md)
+* [Running IS-IS over IPv4 Unnumbered and IPv6 LLA-Only Interfaces](basic/7-unnumbered.md)
 
 ## IS-IS Features
 
@@ -53,7 +53,7 @@ Interested in advanced concepts? How about:
 * [Multilevel IS-IS Deployments](advanced/1-multilevel.md)
 * [Distributing Level-2 IS-IS Routes into Level-1 Areas](advanced/2-route-leak.md)
 * [Summarizing Level-1 Routes into Level-2 Backbone](advanced/3-summarization.md)
-* [Suboptimal IS-IS Intra-area Routing](advanced/4-suboptimal.md)<!--new-->
+* [Suboptimal IS-IS Intra-Area Routing](advanced/4-suboptimal.md)<!--new-->
 
 ## Challenge Labs
 

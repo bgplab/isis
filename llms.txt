@@ -28,7 +28,7 @@ in the <category>/<lab> directory of the repository.
 - [Using IS-IS Metrics](https://isis.bgplabs.net/basic/4-metric.md): Change IS-IS interface metrics to steer traffic away from a low-speed link, and learn the differences between narrow, wide, and transitional metrics.
 - [Dual-Stack (IPv4+IPv6) IS-IS Routing](https://isis.bgplabs.net/basic/5-ipv6.md): Add IPv6 to an IPv4 IS-IS network, see why single-topology routing breaks when a link does not run IPv6, and fix it with multi-topology IS-IS.
 - [Optimize Simple IS-IS Deployments](https://isis.bgplabs.net/basic/6-level-2.md): See how the default level-1-2 IS-IS router type duplicates routing information in a single-area network, and configure the routers as level-2-only routers.
-- [Running IS-IS Over Unnumbered/LLA-only Interfaces](https://isis.bgplabs.net/basic/7-unnumbered.md): Migrate IS-IS point-to-point and LAN interfaces to unnumbered IPv4 and LLA-only IPv6 addressing, and check whether IS-IS routing still works.
+- [Running IS-IS over Unnumbered/LLA-Only Interfaces](https://isis.bgplabs.net/basic/7-unnumbered.md): Migrate IS-IS point-to-point and LAN interfaces to unnumbered IPv4 and LLA-only IPv6 addressing, and check whether IS-IS routing still works.
 
 ## Features
 
@@ -46,7 +46,7 @@ in the <category>/<lab> directory of the repository.
 - [Multilevel IS-IS Deployments](https://isis.bgplabs.net/advanced/1-multilevel.md): Build a multilevel IS-IS network with a level-1 area and a level-2 backbone: router and circuit types, default routing, and suboptimal inter-area routing.
 - [Distributing Level-2 IS-IS Routes into Level-1 Areas](https://isis.bgplabs.net/advanced/2-route-leak.md): Fix suboptimal inter-area routing by distributing level-2 IS-IS prefixes into a level-1 area (RFC 5302 route leaking).
 - [Summarizing Level-1 Routes into Level-2 Backbone](https://isis.bgplabs.net/advanced/3-summarization.md): Summarize level-1 IS-IS prefixes into the level-2 backbone to shrink routing tables and stop level-1 reachability changes from spilling into the backbone.
-- [Suboptimal IS-IS Intra-area Routing](https://isis.bgplabs.net/advanced/4-suboptimal.md): Explore how level-1 area design causes suboptimal IS-IS intra-area routing, fix it, and see what happens when a level-1 area partitions.
+- [Suboptimal IS-IS Intra-Area Routing](https://isis.bgplabs.net/advanced/4-suboptimal.md): Explore how level-1 area design causes suboptimal IS-IS intra-area routing, fix it, and see what happens when a level-1 area partitions.
 - [Build an SR-MPLS Network with IS-IS](https://isis.bgplabs.net/advanced/10-sr.md): Challenge lab: build a BGP-free SR-MPLS core in which IS-IS advertises MPLS labels (segment identifiers), replacing LDP.
 - [Configure IS-IS Fast Reroute Using TI-LFA](https://isis.bgplabs.net/advanced/11-ti-lfa.md): Challenge lab: configure IS-IS fast reroute with Topology-Independent LFA (TI-LFA) and SR-MPLS in a topology where plain LFA cannot protect traffic.
 - [Configure IS-IS Flexible Algorithms](https://isis.bgplabs.net/advanced/12-delay.md): Challenge lab: use IS-IS Flexible Algorithms and SR-MPLS to send latency-sensitive traffic over low-delay paths while other traffic uses the IGP metric.

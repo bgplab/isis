@@ -115,7 +115,7 @@ After enabling the IS-IS daemon and restarting FRR, you should see the `isisd` p
 
 ## Work with the FRRouting CLI {#vtysh}
 
-FRRouting suite includes a virtual shell (*vtysh*) closely resembling industry-standard CLI[^ISC]. It has to be started from the Linux command line with the vtysh command. The `vtysh` CLI has to run as the root user unless you change the FRR-related permissions to allow a regular user to use it. The usual command to start the _vtysh_ is thus `sudo vtysh` on FRRouting virtual machines and `vtysh` (because you're already logged in as root) on FRRouting containers (see also: [To Sudo Or Not to Sudo](#sudo)).
+FRRouting suite includes a virtual shell (*vtysh*) closely resembling industry-standard CLI[^ISC]. It has to be started from the Linux command line with the vtysh command. The `vtysh` CLI has to run as the root user unless you change the FRR-related permissions to allow a regular user to use it. The usual command to start the _vtysh_ is thus `sudo vtysh` on FRRouting virtual machines and `vtysh` (because you're already logged in as root) on FRRouting containers (see also: [To Sudo or Not to Sudo](#sudo)).
 
 [^ISC]: An euphemism for *Cisco IOS CLI* that is used when you try to avoid nasty encounters with Cisco's legal team.
 
@@ -173,7 +173,7 @@ r2(config)# router isis Gandalf
 r2(config-router)#
 ```
 
-## To Sudo Or Not to Sudo {#sudo}
+## To Sudo or Not to Sudo {#sudo}
 
 The _vtysh_ usually has to run as the **root** user, so you should start it with the `sudo vtysh` command. Unfortunately, things are never as simple as they look in the Linux world:
 
