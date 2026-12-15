@@ -1,7 +1,7 @@
 ---
 description: "Migrate IS-IS point-to-point and LAN interfaces to unnumbered IPv4 and LLA-only IPv6 addressing, and check whether IS-IS routing still works."
 ---
-# Running IS-IS Over Unnumbered/LLA-only Interfaces
+# Running IS-IS over Unnumbered/LLA-Only Interfaces
 
 IS-IS does not use IPv4 or IPv6 to exchange routing information. It uses a [dedicated layer-3 protocol](https://blog.ipspace.net/2009/06/is-is-is-not-running-over-clnp/) (it has its own 802.1 Service Access Point -- SAP) and transports IPv4/IPv6 information only in various TLVs inside the LSPs.
 
@@ -125,7 +125,7 @@ r1#show ipv6 route isis
 !!! Tip
     The IS-IS IPv6 routes use IPv6 LLA as the next-hop IPv6 address.
 
-## Migrating to Unnumbered/LLA-only Interfaces
+## Migrating to Unnumbered/LLA-Only Interfaces
 
 Replace IPv4/IPv6 addresses on all Ethernet interfaces of all routers in your lab with unnumbered IPv4 addresses and link-local-only IPv6.
 

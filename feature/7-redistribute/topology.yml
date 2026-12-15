@@ -1,4 +1,4 @@
-# Route redistribution into IS-IS
+# Route Redistribution into IS-IS
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 name: redistribute

@@ -1,7 +1,7 @@
 ---
 description: "Explore how level-1 area design causes suboptimal IS-IS intra-area routing, fix it, and see what happens when a level-1 area partitions."
 ---
-# Suboptimal IS-IS Intra-area Routing
+# Suboptimal IS-IS Intra-Area Routing
 
 By [Dan Partelly](https://github.com/DanPartelly)
 {.author-byline }
